@@ -1,0 +1,184 @@
+{
+   "restaurants":[
+      {
+         "id":3,
+         "nome":"Coco Bambu",
+         "descricao":"Coco Bambu é referência em frutos do mar, com pratos fartos e ambiente sofisticado, ideal para encontros e celebrações especiais.",
+         "foto_perfil":"../assets/images/restaurante/Banner-Coco-Bambu.png",
+         "banner":"../assets/images/restaurante/logoCoco_Bambu.jpg",
+         "localidade":"Fortaleza",
+         "categoria":"Frutos do Mar",
+         "avaliacao_media":4.6,
+         "pratos":[
+            {
+               "nome":"Camarão Internacional",
+               "foto":"../assets/images/prato/CamaraoInternacional.jpg",
+               "descricao":"Arroz cremoso com camarões, presunto, ervilhas e gratinado com queijo mussarela. Um dos pratos mais famosos da casa.",
+               "avaliacao_media":4.8,
+               "reviews":[
+                  {
+                     "author":"maria.silva@example.com",
+                     "stars":5,
+                     "descricao":"Sensacional! O sabor é indescritível e a porção serve muito bem duas pessoas.",
+                     "date":"2025-01-12T19:30:00Z",
+                     "likes":512
+                  },
+                  {
+                     "author":"lucas.almeida@example.com",
+                     "stars":4,
+                     "descricao":"Muito bom, mas poderia ter vindo com menos sal. O ambiente compensa!",
+                     "date":"2025-02-03T17:10:00Z",
+                     "likes":214
+                  }
+               ]
+            },
+            {
+               "nome":"Peixe à Delícia",
+               "foto":"../assets/images/prato/Peixe-a-Delicia.jpg",
+               "descricao":"Filé de peixe grelhado coberto com purê de banana, molho branco e queijo gratinado.",
+               "avaliacao_media":4.7,
+               "reviews":[
+                  {
+                     "author":"carla.mendes@example.com",
+                     "stars":5,
+                     "descricao":"Um clássico do Coco Bambu! Sabor equilibrado e apresentação impecável.",
+                     "date":"2025-02-18T13:45:00Z",
+                     "likes":398
+                  },
+                  {
+                     "author":"joao.santos@example.com",
+                     "stars":4,
+                     "descricao":"Muito gostoso, mas o tempo de espera foi um pouco longo.",
+                     "date":"2025-02-20T21:05:00Z",
+                     "likes":276
+                  }
+               ]
+            },
+            {
+               "nome":"Filé à Parmegiana",
+               "foto":"../assets/images/prato/File.jpg",
+               "descricao":"Filé mignon à milanesa envoltos em molho caseiro de tomate fresco e gratinado com queijos muçarela e parmesão. Servido com espaguete no próprio molho ou com arroz branco e batatas fritas.",
+               "avaliacao_media":4.5,
+               "reviews":[
+                  {
+                     "author":"caio.ribeiro@example.com",
+                     "stars":5,
+                     "descricao":"Sensacional! O sabor é indescritível e a porção serve muito bem duas pessoas.",
+                     "date":"2025-01-12T19:30:00Z",
+                     "likes":254
+                  }
+               ]
+            },
+                        {
+               "nome":"Lagosta a Thermidor",
+               "foto":"../assets/images/prato/Lagosta.jpg",
+               "descricao":"Lagosta gratinada com molho bechamel, conhaque e mostarda, servida com arroz branco e legumes salteados.",
+               "avaliacao_media":4.8,
+               "reviews":[
+                  {
+                     "author":"joao.santos@example.com",
+                     "stars":5,
+                     "descricao":"Deliciosa e sofisticada, perfeita para ocasiões especiais.",
+                     "date":"2025-02-25T19:00:00Z",
+                     "likes":320
+                  }
+               ]
+            }
+         ]
+      },
+      {
+         "id":4,
+         "nome":"Vignoli",
+         "descricao":"Vignoli é um restaurante italiano contemporâneo que combina tradição e sofisticação. Suas massas frescas e vinhos selecionados oferecem uma verdadeira experiência gastronômica.",
+         "foto_perfil":"../assets/images/restaurante/Vignoli-Logo.png",
+         "banner":"../assets/images/restaurante/Vignoli-Banner.png",
+         "localidade":"Fortaleza",
+         "categoria":"Italiana",
+         "avaliacao_media":4.4,
+         "pratos":[
+            {
+               "nome":"Frango Caipira",
+               "foto":"../assets/images/prato/FrangoCaipira.jpg",
+               "descricao":"Molho de tomate, mussarela de búfala, provolone, frango, milho verde, catupiry, alho crocante e orégano.",
+               "avaliacao_media":4.5,
+               "reviews":[
+                  {
+                     "author":"sofia.martins@example.com",
+                     "stars":5,
+                     "descricao":"Delicioso! O molho é cremoso e suave, um dos melhores frangos caipiras que já comi.",
+                     "date":"2025-03-05T18:00:00Z",
+                     "likes":340
+                  },
+                  {
+                     "author":"ana.lopes@example.com",
+                     "stars":4,
+                     "descricao":"Gostei bastante, mas achei que poderia ter um pouco mais de frango.",
+                     "date":"2025-03-06T12:40:00Z",
+                     "likes":192
+                  }
+               ]
+            },
+            {
+               "nome":"Diávola",
+               "foto":"../assets/images/prato/Diavola.jpg",
+               "descricao":"Molho de tomate, mussarela, salame italiano, geleia de pimenta, orégano, pimenta calabresa e manjericão.",
+               "avaliacao_media":4.5,
+               "reviews":[
+                  {
+                     "author":"sofia.martins@example.com",
+                     "stars":5,
+                     "descricao":"Delicioso! O molho é cremoso e suave, um dos melhores diávolas que já comi.",
+                     "date":"2025-03-05T18:00:00Z",
+                     "likes":340
+                  }
+               ]
+            },
+            {
+               "nome":"Camarão ao Pesto e Burrata",
+               "foto":"../assets/images/prato/CamaraoPestoBurrata.jpg",
+               "descricao":"Massa fresca ao molho pesto sob cama de pomodoro, camarões grelhados e finalizado com creme de burrata.",
+               "avaliacao_media":4.5,
+               "reviews":[
+                  {
+                     "author":"sofia.martins@example.com",
+                     "stars":5,
+                     "descricao":"Delicioso! O molho é cremoso e suave, um dos melhores pestos que já comi.",
+                     "date":"2025-03-05T18:00:00Z",
+                     "likes":340
+                  }
+               ]
+            },
+                        {
+               "nome":"Carbonara",
+               "foto":"../assets/images/prato/Carbonara.jpg",
+               "descricao":"Spaguetti com molho cremoso de parmesão, ovos e bacon crocante.",
+               "avaliacao_media":4.5,
+               "reviews":[
+                  {
+                     "author":"sofia.martins@example.com",
+                     "stars":5,
+                     "descricao":"Delicioso! O molho é cremoso e suave, um dos melhores carbonaras que já comi.",
+                     "date":"2025-03-05T18:00:00Z",
+                     "likes":340
+                  }
+               ]
+            },
+            {
+               "nome":"Risoto de Camarão",
+               "foto":"../assets/images/prato/RisotoCamarao.jpg",
+               "descricao":"Risoto de camarões e tomate confit, finalizado com crispy de parma.",
+               "avaliacao_media":4.6,
+               "reviews":[
+                  {
+                     "author":"pedro.rocha@example.com",
+                     "stars":5,
+                     "descricao":"Risoto no ponto certo, sabor intenso e bem equilibrado. Excelente carta de vinhos!",
+                     "date":"2025-03-10T20:10:00Z",
+                     "likes":411
+                  }
+               ]
+            }
+         ]
+      }
+   ]
+}
